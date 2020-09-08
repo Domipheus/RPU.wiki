@@ -32,12 +32,12 @@ Machine level vectored interrupt handling is fully supported for misaligned jump
 
 As part of a 100MHz ArtyS7-RPU-SoC, using standard build methodology using Xilinx Vivado 2018.1, the core uses the following resources. No effort has been put into reducing utilization at this time.
 
-Slice LUTs: 3291
-Slice Reg: 1156
-F7 MUX: 80
-Slices: 1116
-LUT as Logic: 3291
-LUT FlipFlopPairs: 508
-Block RAM Tile: 1
-DSPs: 12
+* Slice LUTs: 3291
+* Slice Reg: 1156
+* F7 MUX: 80
+* Slices: 1116
+* LUT as Logic: 3291
+* LUT FlipFlopPairs: 508
+* Block RAM Tile: 1
+* DSPs: 12
 
